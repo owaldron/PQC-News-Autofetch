@@ -91,3 +91,11 @@ article whose link appears here. Format: `- [YYYY-MM-DD captured] Title — URL`
 - [2026-11-22] PQC 2026 Conference Programme — Status Report on the Additional Signature Schemes Initiative; SQIsign Updates; Cryptanalysis of Hawk — https://www.creachlabs.fr/en/conferences-scientific-meetings-high-stakes/pqc-2026-post-quantum-cryptography-conference
 - [2026-11-22] Improving the Efficiency of 4-Dimensional SQIsign — https://eprint.iacr.org/2026/2906
 - [2026-11-22] A Single-Trace Side-Channel Attack on the KpqC Digital Signature Scheme AIMer v3 — https://eprint.iacr.org/2026/2859
+- [2026-12-01] Faulting the Proof: Key Recovery Attacks on MQOM, SDitH and FAEST — https://eprint.iacr.org/2026/3064
+- [2026-12-01] Compressing UOV/MAYO Public Keys for Free — https://eprint.iacr.org/2026/3081
+- [2026-12-01] Remote Fault Attacks on PIOP-based Post-Quantum Digital Signatures using Statistical Ineffective Fault Analysis — https://eprint.iacr.org/2026/3019
+- [2026-12-01] Security Analysis of Homogeneous MQ-Based Post-Quantum Signature Schemes — https://eprint.iacr.org/2026/3056
+- [2026-12-01] Four Dimensions Strike Back: Fast Isogeny Computation via Special Automorphisms — https://eprint.iacr.org/2026/2983
+- [2026-12-01] Resource-Aware Deployment of NIST Additional PQC Signatures on Automotive ECUs — https://eprint.iacr.org/2026/3049
+- [2026-12-01] QUISA: A Compact, Flexible and Unified Instruction-Set Coprocessor for QR-UOV Signature — https://arxiv.org/abs/2611.28687
+- [2026-12-01] qt-KLPT²: Shorter Isogeny Chains in Dimension Two from Qlapoti-type Norm Equations — https://eprint.iacr.org/2026/3108
