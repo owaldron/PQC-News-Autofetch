@@ -99,3 +99,11 @@ article whose link appears here. Format: `- [YYYY-MM-DD captured] Title — URL`
 - [2026-12-01] Resource-Aware Deployment of NIST Additional PQC Signatures on Automotive ECUs — https://eprint.iacr.org/2026/3049
 - [2026-12-01] QUISA: A Compact, Flexible and Unified Instruction-Set Coprocessor for QR-UOV Signature — https://arxiv.org/abs/2611.28687
 - [2026-12-01] qt-KLPT²: Shorter Isogeny Chains in Dimension Two from Qlapoti-type Norm Equations — https://eprint.iacr.org/2026/3108
+- [2026-12-07] Concretely Accelerating the Claw-Search Attack on the Endomorphism Ring Problem — https://eprint.iacr.org/2026/3138
+- [2026-12-07] On the Complexity of the F4 Algorithm for MQ Systems — https://eprint.iacr.org/2026/3150
+- [2026-12-07] Refined Complexity of Supersingular Isogeny Path Finding via Smooth Cyclic Isogenies — https://eprint.iacr.org/2026/3122
+- [2026-12-07] Breaking the Fukuoka MQ Challenge Type III (n=39, m=78) Record on Commodity GPUs — https://eprint.iacr.org/2026/3111
+- [2026-12-07] Post-AI Cryptography: Is Cryptographic Security Ready for AI-Driven Cryptanalysis? — https://eprint.iacr.org/2026/3141
+- [2026-12-07] Are Two Nonlinear Components Enough: Frobenius-Exponent Parameterization and the Algebraic Limits of Mersenne-Based OWFs — https://eprint.iacr.org/2026/3146
+- [2026-12-07] What Failed Post-Quantum Cryptography Algorithms Can Teach CISOs About Security — https://www.forbes.com/councils/forbestechcouncil/2026/12/07/what-failed-post-quantum-cryptography-algorithms-can-teach-cisos-about-security/
+- [2026-12-07] Generic Post-Quantum Anamorphic Signatures: Private, Broadcast, and Threshold Channels from Multi-Round Proofs — https://eprint.iacr.org/2026/3103
