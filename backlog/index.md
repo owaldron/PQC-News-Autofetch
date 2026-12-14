@@ -107,3 +107,4 @@ article whose link appears here. Format: `- [YYYY-MM-DD captured] Title — URL`
 - [2026-12-07] Are Two Nonlinear Components Enough: Frobenius-Exponent Parameterization and the Algebraic Limits of Mersenne-Based OWFs — https://eprint.iacr.org/2026/3146
 - [2026-12-07] What Failed Post-Quantum Cryptography Algorithms Can Teach CISOs About Security — https://www.forbes.com/councils/forbestechcouncil/2026/12/07/what-failed-post-quantum-cryptography-algorithms-can-teach-cisos-about-security/
 - [2026-12-07] Generic Post-Quantum Anamorphic Signatures: Private, Broadcast, and Threshold Channels from Multi-Round Proofs — https://eprint.iacr.org/2026/3103
+- [2026-12-13] CBOR Object Signing and Encryption (COSE) and JSON Object Signing and Encryption (JOSE) Registrations for SQIsign (draft-mott-cose-sqisign-11) — https://datatracker.ietf.org/doc/draft-mott-cose-sqisign/
